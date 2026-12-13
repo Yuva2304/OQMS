@@ -142,7 +142,7 @@ export default function Login() {
                     className={`form-control qh-input border-start-0 ${
                       errors.username ? "is-invalid" : ""
                     }`}
-                    placeholder="e.g. student1"
+                    placeholder="Enter your username"
                   />
                   <div className="invalid-feedback">{errors.username}</div>
                 </div>
