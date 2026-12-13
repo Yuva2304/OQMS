@@ -1,6 +1,7 @@
 # QuizHub — Online Quiz Management System (OQMS)
 
-> **Live Demo:** _Deploy on Vercel + Render and add your live URL here (e.g., `https://oqms-quizhub.vercel.app`)_
+> **Live App:** [https://oqms.vercel.app](https://oqms.vercel.app)  
+> **Live API:** [https://quizhub-oqms-api.onrender.com/api/](https://quizhub-oqms-api.onrender.com/api/)
 
 A full-stack **Online Quiz Management System** built with **Django REST Framework** (JWT authentication) and **React + Vite** (Bootstrap 5, Framer Motion, Lucide Icons, jsPDF).
 
