@@ -1,7 +1,7 @@
 # QuizHub — Online Quiz Management System (OQMS)
 
 > **Live App:** [https://oqms.vercel.app](https://oqms.vercel.app)  
-> **Live API:** [https://quizhub-oqms-api.onrender.com/api/](https://quizhub-oqms-api.onrender.com/api/)
+
 
 A full-stack **Online Quiz Management System** built with **Django REST Framework** (JWT authentication) and **React + Vite** (Bootstrap 5, Framer Motion, Lucide Icons, jsPDF).
 
@@ -55,12 +55,3 @@ npm run dev
 
 The app will run at `http://localhost:5173/`.
 
-## Live Deployment (Free Hosting)
-
-1. **Deploy Backend on [Render](https://render.com)**:
-   - Connect your GitHub repo (`Yuva2304/OQMS`) using the included `render.yaml` Blueprint (or create a Web Service with Root Directory `backend`).
-   - Copy your live backend URL (e.g., `https://quizhub-oqms-api.onrender.com`).
-2. **Deploy Frontend on [Vercel](https://vercel.com)**:
-   - Import `Yuva2304/OQMS` and set **Root Directory** to `frontend`.
-   - Add Environment Variable: `VITE_API_URL` = `https://quizhub-oqms-api.onrender.com/api/` (include the trailing `/api/`).
-   - Deploy and paste your live Vercel URL into the **Live Demo** link at the top of this README!
