@@ -1,7 +1,10 @@
 import axios from "axios";
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/";
+
 const API = axios.create({
-  baseURL: "http://127.0.0.1:8000/api/",
+  baseURL: API_BASE_URL,
   headers: {
     "Content-Type": "application/json",
   },
@@ -35,7 +38,7 @@ API.interceptors.response.use(
         const refresh = localStorage.getItem("refresh_token");
         if (!refresh) throw new Error("No refresh token");
 
-        const res = await axios.post("http://127.0.0.1:8000/api/token/refresh/", { refresh });
+        const res = await axios.post(`${API_BASE_URL}token/refresh/`, { refresh });
         const newAccess = res.data.access;
 
         localStorage.setItem("access_token", newAccess);
